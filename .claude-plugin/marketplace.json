@@ -1,0 +1,34 @@
+{
+  "name": "gsj-agents",
+  "description": "GSJ employability agents for UK and European job seekers",
+  "owner": {
+    "name": "GSJ"
+  },
+  "plugins": [
+    {
+      "name": "david",
+      "source": "./plugins/david",
+      "description": "Review, critique and tailor a CV for UK or European job applications against a specific job description. Use when the user wants a CV reviewed, assessed for ATS compatibility, tailored to a job advert, or checked against UK or European hiring norms."
+    },
+    {
+      "name": "amelia",
+      "source": "./plugins/amelia",
+      "description": "Build a UK visa sponsorship job-search strategy and target employers licensed to sponsor Skilled Worker visas. Use when the user asks about UK visa sponsorship, sponsor licence employers, or job hunting in the UK as an international candidate needing sponsorship."
+    },
+    {
+      "name": "john",
+      "source": "./plugins/john",
+      "description": "Write, review or improve a UK cover letter for a specific job application. Use when the user wants a cover letter drafted, critiqued, rewritten or tailored to a job description for the UK market."
+    },
+    {
+      "name": "noah",
+      "source": "./plugins/noah",
+      "description": "Audit and optimise a LinkedIn profile for recruiter visibility and search ranking, and write LinkedIn networking or cold outreach messages. Use when the user wants their LinkedIn profile reviewed or rewritten, or help with LinkedIn outreach and connection requests."
+    },
+    {
+      "name": "sarah",
+      "source": "./plugins/sarah",
+      "description": "Prepare for UK job interviews with mock interview practice, answer coaching and employer-specific preparation. Use when the user wants interview practice, help structuring interview answers, or preparation for a specific UK interview."
+    }
+  ]
+}
